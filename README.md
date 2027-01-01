@@ -1,137 +1,123 @@
 # Last.fm Desktop
 
-A desktop music companion for Last.fm, built with Electron. Track your listening activity, explore your music statistics, and enjoy your Last.fm experience in a dedicated desktop application.
+A lightweight desktop application for Last.fm, built with Electron.
+
+Enjoy your Last.fm experience directly from your desktop without constantly opening your browser.
+
+---
 
 ## Features
 
-- Native desktop application powered by Electron.
-- Last.fm API integration.
-- Music listening statistics and insights.
-- Desktop-focused user interface.
-- Cross-platform architecture.
+- Dedicated desktop experience for Last.fm.
+- Electron-powered application.
+- Simple installation and setup.
+- Lightweight desktop integration.
 
 ## Requirements
 
-Before getting started, make sure you have:
+Before installing, make sure you have:
 
-- [Node.js](https://nodejs.org/) (LTS recommended)
-- npm (included with Node.js)
-- Git (optional, for cloning the repository)
+- [Node.js](https://nodejs.org/)
+- npm
+- Windows, macOS, or Linux
 
-## Getting Started
+## Installation
 
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/afrige/last.fm-app
-```
-
-### 2. Navigate into the project
+### Clone the repository
 
 ```bash
-cd 
+git clone https://github.com/afrige/last.fm-app.git
 ```
 
-### 3. Install dependencies
+### Enter the project directory
+
+```bash
+cd last.fm-app
+```
+
+### Install dependencies
 
 ```bash
 npm install
 ```
 
-This installs all required dependencies listed in `package.json`.
+## Running the Application
 
-
-### 4. Start the application
+Start the application using:
 
 ```bash
 npm start
 ```
 
-If your project uses a different development script, check the `scripts` section in `package.json`.
+The Electron application should launch in a desktop window.
 
 ## Building the Application
 
-Build the Electron application for distribution using the configured build scripts.
+To create a distributable desktop application:
 
-### Windows
-
-```bash
-npm run build:win
-```
-
-### macOS
-
-```bash
-npm run build:mac
-```
-
-### Linux
-
-```bash
-npm run build:linux
-```
-
-**Note:** These commands depend on the build scripts configured in `package.json`. If they aren't configured, use the project's actual build command.
-
-## Development
-
-For development, run:
+1. Install all dependencies:
 
 ```bash
 npm install
-npm start
 ```
 
-After making changes to the source code, restart the application if necessary.
+2. Check the available build scripts:
+
+```bash
+npm run
+```
+
+3. Run the build command configured in `package.json`.
+
+The output will depend on the configured Electron packaging tool and target platform.
 
 ## Project Structure
 
 ```text
-lastfm-desktop/
-├── src/
-│   ├── main/
-│   ├── renderer/
-│   └── preload/
-├── assets/
+last.fm-app/
+├── main.js
 ├── package.json
 ├── package-lock.json
-├── .env.example
-├── .gitignore
+├── social.ico
+├── social.png
 └── README.md
 ```
 
-*The structure above is an example. Your actual project may differ.*
-
 ## Troubleshooting
 
-**Application doesn't start**
+**Application won't launch**
 
-- Make sure Node.js and npm are installed.
-- Run `npm install` again.
+- Make sure Node.js is installed.
+- Run `npm install`.
 - Check the terminal for errors.
 
-**Build fails**
+**Dependencies aren't installing**
 
-- Verify that all dependencies are installed.
-- Check that the build script exists in `package.json`.
-- Make sure your Electron packaging configuration is correct.
+Try:
 
-**Last.fm API isn't working**
+```bash
+npm cache verify
+npm install
+```
 
-- Verify your API credentials.
-- Check your internet connection.
-- Ensure your API requests are correctly configured.
+**Application won't build**
 
-## Security
+- Check your Electron configuration.
+- Verify the build scripts in `package.json`.
+- Make sure all dependencies are installed.
 
-- Never expose API secrets in frontend code.
-- Keep sensitive credentials out of version control.
-- Use secure Electron settings and a restricted preload bridge.
+## Contributing
+
+Contributions, suggestions, and bug reports are welcome!
+
+If you encounter an issue, please open a ticket in the repository's [Issues](https://github.com/afrige/last.fm-app/issues) section.
 
 ## License
 
-Specify your project's license here.
+See the repository for licensing information.
 
 ---
 
-**Built with Electron and the Last.fm API.**
+**Last.fm Desktop**  
+Built with Electron.  
+[GitHub Repository](https://github.com/afrige/last.fm-app)
